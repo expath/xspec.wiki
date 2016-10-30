@@ -35,4 +35,4 @@ The following example taken from the XSpec project illustrates how to run XSpec 
 
 Here is an output of a successful build with XSpec tests on Travis:
 
-![Integration with Travis](images/integration-with-travis.png "Integration with Travis")
+![Integration with Travis](https://github.com/cirulls/xspec/wiki/images/integration-with-travis.png)
