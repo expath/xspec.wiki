@@ -17,6 +17,7 @@
 * [[Running with Emacs]]
 
 **Continuous Integration**
+* [[Integration with Travis]]
 * [[Integration with TeamCity]]
 [//]: # (* [[Integration with Jenkins]])
 
